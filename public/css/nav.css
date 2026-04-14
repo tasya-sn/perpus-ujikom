@@ -1,0 +1,134 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f1f5f9;
+    display: flex;
+}
+
+/* --- SIDEBAR STYLE --- */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #1e293b; /* Warna gelap ala dashboard */
+    color: white;
+    position: fixed; /* Supaya tetap di kiri saat di-scroll */
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.sb-brand {
+    padding: 25px;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #0f172a;
+}
+
+.nav-menu {
+    padding: 20px 0;
+    overflow-y: auto;
+}
+
+.sb-heading {
+    padding: 10px 25px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    padding: 12px 25px;
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: 0.3s;
+    gap: 12px;
+}
+
+.nav-link:hover, .nav-link.active {
+    background: #334155;
+    color: white;
+}
+
+.nav-link i {
+    width: 20px;
+}
+
+/* --- MAIN CONTENT STYLE --- */
+.main-content {
+    margin-left: 260px; /* HARUS SAMA dengan lebar sidebar */
+    width: calc(100% - 260px);
+    min-height: 100vh;
+}
+
+.topbar {
+    height: 70px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 30px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.main-container {
+    padding: 30px;
+}
+
+/* --- TABLE & CARD STYLE --- */
+.data-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #f8fafc;
+    padding: 12px;
+    text-align: left;
+    color: #64748b;
+    font-size: 13px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+    font-size: 14px;
+}
+
+/* Tombol + Tambah Anggota */
+.btn-add {
+    background: #3b82f6;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.btn-add:hover {
+    background: #2563eb;
+}
